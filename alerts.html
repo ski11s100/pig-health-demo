@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+
+<html lang="ru">
+<head><meta name="robots" content="noindex,nofollow"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f6f7fb" name="theme-color"/>
+<title>Тревоги · Pig Health Monitor</title>
+<link href="./static/mark.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="./static/fonts/manrope.ttf" rel="preload" type="font/ttf"/>
+<link href="./static/style.css" rel="stylesheet"/>
+<link href="./demo.css" rel="stylesheet"/></head>
+<body class="workspace">
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="masthead">
+<div class="masthead-inner">
+<a class="brand" href="./">
+<img alt="" height="40" src="./static/mark.svg" width="40"/><strong>Pig Health</strong>
+</a>
+<nav aria-label="Основная навигация" class="site-nav">
+<a class="nav-link" href="./"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"></path></svg><span>Обход</span></a>
+<a class="nav-link" href="./sample.html"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"></path></svg><span>Звук и микрофон</span></a>
+<a class="nav-link" href="./sounds-1-0.html"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M4 5v14M9 5v14m6-14 5 14"></path></svg><span>Пять звуков</span></a>
+<a aria-current="page" class="nav-link" href="./alerts.html"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 6-2.5 8h17C20.5 15 18 15 18 9ZM10 20q2 2 4 0M12 2v1"></path></svg><span>Тревоги</span></a>
+
+
+</nav>
+<div class="masthead-account">Учебный стенд</div>
+</div>
+</header>
+<main class="content" id="main">
+<header class="page-heading"><div><h1>Журнал тревог</h1><p>Фактические отклонения и прогнозы по секциям.</p></div></header><p class="local-note">Изменения хранятся только в этом браузере. Учебный маршрут остаётся исходным.</p>
+<section aria-labelledby="alert-list-title" class="card table-card alert-list">
+<div class="panel-heading"><div><h2 id="alert-list-title">Все события</h2><p>Сначала новые</p></div></div>
+<div aria-label="Таблица тревог" class="table-scroll" role="region" tabindex="0">
+<table class="alerts-table">
+<thead><tr><th>Секция и время</th><th>Тип</th><th>Индекс</th><th>Отклонение</th><th>Вероятная причина</th><th>Статус</th><th>Действие</th></tr></thead>
+<tbody>
+<tr>
+<th scope="row"><a href="./section-1-0.html">Секция 1 · учебная</a><br/><small class="muted">17.01.2026 23:00 UTC</small></th>
+<td><span class="badge forecast"><span aria-hidden="true" class="badge-dot"></span>Прогнозная</span></td>
+<td><span class="numeric">1,66</span><br/><small class="muted">Норма -0,15</small></td>
+<td>2,2 σ</td>
+<td>
+<p class="cause-label">Температура · лаг 24 ч</p>
+<small class="muted">18,8% измерений вне нормы</small>
+<small class="muted"> · r = -0,79</small>
+</td>
+<td><span class="badge new">Новая</span></td>
+<td><form class="alert-form" data-key="./alerts/2/status" method="post">
+<select aria-label="Статус тревоги 2" name="status">
+<option selected="" value="new">Новая</option>
+<option value="in_review">На проверке</option>
+<option value="closed">Закрыта</option>
+</select>
+<input aria-label="Комментарий к тревоге 2" name="comment" placeholder="Комментарий" value=""/>
+<button class="btn small secondary" type="submit">Сохранить</button>
+</form></td>
+</tr>
+<tr>
+<th scope="row"><a href="./section-2-0.html">Секция 2 · учебная</a><br/><small class="muted">04.01.2026 07:00 UTC</small></th>
+<td><span class="badge actual"><span aria-hidden="true" class="badge-dot"></span>Фактическая</span></td>
+<td><span class="numeric">2,99</span><br/><small class="muted">Норма -0,01</small></td>
+<td>3,6 σ</td>
+<td>
+<p class="cause-label">Аммиак (NH₃) · лаг 33 ч</p>
+<small class="muted">Измерения в пределах нормы</small>
+<small class="muted"> · r = 0,32</small>
+</td>
+<td><span class="badge new">Новая</span></td>
+<td><form class="alert-form" data-key="./alerts/1/status" method="post">
+<select aria-label="Статус тревоги 1" name="status">
+<option selected="" value="new">Новая</option>
+<option value="in_review">На проверке</option>
+<option value="closed">Закрыта</option>
+</select>
+<input aria-label="Комментарий к тревоге 1" name="comment" placeholder="Комментарий" value=""/>
+<button class="btn small secondary" type="submit">Сохранить</button>
+</form></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<script defer="" src="./static/ui.js"></script>
+<script defer="" src="./demo.js"></script></body>
+</html>

@@ -1,0 +1,21 @@
+#status:empty,.level,.recording .sound-strip,.recording .source-caption,.recording h2{display:none}
+.recording:before{content:"Запись с микрофона";font-size:clamp(23px,2.4vw,32px);font-weight:750;line-height:1.15;display:block;letter-spacing:-.03em}
+.recording .level{display:flex;gap:14px;align-items:center;margin:26px 0}
+.level canvas{min-width:0;flex:1;height:64px}
+.record-dot{width:12px;height:12px;border-radius:100%;background:#ff9999;box-shadow:0 0 0 6px #ff999929}
+.elapsed{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:680px){
+ .recording:before{max-width:60%;padding-top:10px}
+ .recording .level{margin:55px 0 18px}
+ .level canvas{height:44px}
+}
+#results h2{overflow-wrap:anywhere;min-width:0}
+#results .sensitivity{cursor:pointer;flex:none;margin:0}
+#mic.active{background:#ffdfdc;color:#952534}
+#live .listen{color:var(--accent)}
+#live .listen:disabled{color:var(--sub)}
+@media(max-width:600px){
+ #results table td,#results table th{padding:12px 5px;font-size:13px}
+ #live .listen{font-size:13px}
+ #results .sensitivity{flex-wrap:wrap}
+}

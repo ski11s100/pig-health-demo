@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+
+<html lang="ru">
+<head><meta name="robots" content="noindex,nofollow"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f6f7fb" name="theme-color"/>
+<title>Пять звуков · Pig Health Monitor</title>
+<link href="./static/mark.svg" rel="icon" type="image/svg+xml"/>
+<link as="font" crossorigin="" href="./static/fonts/manrope.ttf" rel="preload" type="font/ttf"/>
+<link href="./static/style.css" rel="stylesheet"/>
+<link href="./demo.css" rel="stylesheet"/></head>
+<body class="workspace">
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="masthead">
+<div class="masthead-inner">
+<a class="brand" href="./">
+<img alt="" height="40" src="./static/mark.svg" width="40"/><strong>Pig Health</strong>
+</a>
+<nav aria-label="Основная навигация" class="site-nav">
+<a class="nav-link" href="./"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"></path></svg><span>Обход</span></a>
+<a class="nav-link" href="./sample.html"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"></path></svg><span>Звук и микрофон</span></a>
+<a aria-current="page" class="nav-link" href="./sounds-1-0.html"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M4 5v14M9 5v14m6-14 5 14"></path></svg><span>Пять звуков</span></a>
+<a class="nav-link" href="./alerts.html"><svg aria-hidden="true" class="icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" viewbox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 6-2.5 6-2.5 8h17C20.5 15 18 15 18 9ZM10 20q2 2 4 0M12 2v1"></path></svg><span>Тревоги</span></a>
+
+
+</nav>
+<div class="masthead-account">Учебный стенд</div>
+</div>
+</header>
+<main class="content" id="main">
+<header class="page-heading">
+<div><span class="edition">aSwine · 14 контрольных записей</span>
+<h1>Пять звуков фермы</h1>
+<p>Прослушайте фрагмент и сравните рабочую метку с решением модели. Каждый звук длится 0,6 секунды.</p>
+</div>
+<a class="btn" href="./sample.html#analyze">Проверить запись</a>
+</header>
+<section class="card sample-panel sounds">
+<div class="panel-heading">
+<div><h2>Контрольная выборка</h2>
+<p>Модель выбирает класс с самой высокой оценкой.</p>
+</div>
+<nav aria-label="Решение модели" class="segmented">
+<a aria-current="page" href="./sounds-22-0.html">Пять классов</a>
+<a href="./sounds-22-1.html">Поиск кашля</a>
+</nav>
+</div>
+<div class="table-scroll"><table>
+<thead><tr><th>Источник и время</th><th>Звук</th><th>Разметка</th><th>Оценка кашля</th><th>Решение CNN</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://github.com/andremsouza/aswine/blob/4bda96b7254c5f55246403e0dd4893a63dd478d2/audio/ALA_E_2_2020-09-30_15-10-49_329.wav">15:10:49</a> + 111,641 с</th>
+<td><div class="sound-strip short"><audio aria-label="Фрагмент 106" controls="" preload="auto" src="./sounds/105.wav"></audio></div></td>
+<td>Хрюканье</td><td class="numeric">0,159</td>
+<td class="trend-up">Шум · ошибка</td>
+</tr>
+<tr><th scope="row"><a href="https://github.com/andremsouza/aswine/blob/4bda96b7254c5f55246403e0dd4893a63dd478d2/audio/ALA_E_2_2020-09-30_15-10-49_329.wav">15:10:49</a> + 68,071 с</th>
+<td><div class="sound-strip short"><audio aria-label="Фрагмент 107" controls="" preload="auto" src="./sounds/106.wav"></audio></div></td>
+<td>Кашель</td><td class="numeric">0,231</td>
+<td>Кашель</td>
+</tr>
+<tr><th scope="row"><a href="https://github.com/andremsouza/aswine/blob/4bda96b7254c5f55246403e0dd4893a63dd478d2/audio/ALA_E_2_2020-09-30_15-10-49_329.wav">15:10:49</a> + 293,701 с</th>
+<td><div class="sound-strip short"><audio aria-label="Фрагмент 108" controls="" preload="auto" src="./sounds/107.wav"></audio></div></td>
+<td>Хрюканье</td><td class="numeric">0,190</td>
+<td>Хрюканье</td>
+</tr>
+<tr><th scope="row"><a href="https://github.com/andremsouza/aswine/blob/4bda96b7254c5f55246403e0dd4893a63dd478d2/audio/ALA_E_2_2020-09-30_15-10-49_329.wav">15:10:49</a> + 69,351 с</th>
+<td><div class="sound-strip short"><audio aria-label="Фрагмент 109" controls="" preload="auto" src="./sounds/108.wav"></audio></div></td>
+<td>Кашель</td><td class="numeric">0,284</td>
+<td>Кашель</td>
+</tr>
+<tr><th scope="row"><a href="https://github.com/andremsouza/aswine/blob/4bda96b7254c5f55246403e0dd4893a63dd478d2/audio/ALA_E_2_2020-09-30_15-10-49_329.wav">15:10:49</a> + 314,441 с</th>
+<td><div class="sound-strip short"><audio aria-label="Фрагмент 110" controls="" preload="auto" src="./sounds/109.wav"></audio></div></td>
+<td>Хрюканье</td><td class="numeric">0,191</td>
+<td>Хрюканье</td>
+</tr>
+</tbody>
+</table></div>
+<div class="panel-heading">
+<p>106–110 из 115 фрагментов</p>
+<nav aria-label="Фрагменты" class="segmented">
+<a href="./sounds-21-0.html">Назад</a>
+<a href="./sounds-23-0.html">Далее</a>
+</nav>
+</div>
+<p class="findings"><strong>На всех 115 фрагментах</strong> модель нашла 16 из 37 случаев кашля и дала 5 ложных сигналов.</p>
+<p class="muted">Записи от 30 сентября 2020 г. Время указано от начала файла. Источник звука — André Moreira Souza и соавторы, <a href="https://github.com/andremsouza/aswine">aSwine</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Метки пяти звуков получены при акустической разметке проекта. Ветеринар их не подтверждал.</p>
+</section>
+</main>
+<script defer="" src="./static/ui.js"></script>
+</body>
+</html>
